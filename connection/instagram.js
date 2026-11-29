@@ -245,7 +245,20 @@ async function createClient() {
       cookies.set('ds_user_id', userId);
     }
 
-    ig.state.generateDevice(process.env.IG_USERNAME || userId || config.bot.name);
+      ig.state.generateDevice(process.env.IG_USERNAME || userId || config.bot.name);
+
+    if (!userId) {
+      throw new SessionError('Could not find the user id in the session. Export the cookies again.');
+    }
+
+    // The app-style login header, built from the browser session cookie.
+    ig.state.authorization = `Bearer IGT:2:${Buffer.from(
+      JSON.stringify({
+        ds_user_id: userId,
+        sessionid: cookies.get('sessionid'),
+        should_use_header_over_cookies: true,
+      })
+    ).toString('base64')}`;
 
     for (const [name, value] of cookies) {
       try {
