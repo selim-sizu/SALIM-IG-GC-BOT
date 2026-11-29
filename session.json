@@ -40,7 +40,7 @@
   },
   {
     "domain": ".instagram.com",
-    "expirationDate": 1796538515,
+    "expirationDate": 1796558438,
     "hostOnly": false,
     "httpOnly": false,
     "name": "dpr",
@@ -79,7 +79,7 @@
   },
   {
     "domain": ".instagram.com",
-    "expirationDate": 1830493718.186626,
+    "expirationDate": 1830513637.997033,
     "hostOnly": false,
     "httpOnly": false,
     "name": "csrftoken",
@@ -88,11 +88,11 @@
     "secure": true,
     "session": false,
     "storeId": "0",
-    "value": "st2pvc3qfeUG7bgR9LuaaOdyU3a7A7gZ"
+    "value": "4xQs0cpkrlyKvbniKxDjF7EYzN3ZH6NT"
   },
   {
     "domain": ".instagram.com",
-    "expirationDate": 1803709718.187584,
+    "expirationDate": 1803729637.997438,
     "hostOnly": false,
     "httpOnly": false,
     "name": "ds_user_id",
@@ -101,11 +101,11 @@
     "secure": true,
     "session": false,
     "storeId": "0",
-    "value": "13401238773"
+    "value": "63701522676"
   },
   {
     "domain": ".instagram.com",
-    "expirationDate": 1827469617.581777,
+    "expirationDate": 1827489635.602917,
     "hostOnly": false,
     "httpOnly": true,
     "name": "sessionid",
@@ -114,7 +114,7 @@
     "secure": true,
     "session": false,
     "storeId": "0",
-    "value": "13401238773%3ALuq4q4R5Ym98Kk%3A23%3AAYnhTUo-mxINkXzQ7z3g3pdVHV4DkU2vBe6JCRZJaA"
+    "value": "63701522676%3A6JT4VczhKYrfst%3A23%3AAYmDZru3TFW3VdBKfENuaWb_AJFh69J0eGIyw7ejyA"
   },
   {
     "domain": ".instagram.com",
@@ -126,11 +126,11 @@
     "secure": true,
     "session": true,
     "storeId": "0",
-    "value": "HIL%2C17841413403215154%2C1797143535%3A01ff13d27cad61c8f738e6b99677dacfff6d25a89b8c7d1278dfa286c8005521e656a187"
+    "value": "GAZ%2C17841463680292690%2C1797163246%3A01ff5e3314fa1ae7caaaaa790a9afa98738d1c13cc147526b56bbf0e1bc96c5d03f53aa4"
   },
   {
     "domain": ".instagram.com",
-    "expirationDate": 1796538737,
+    "expirationDate": 1796558457,
     "hostOnly": false,
     "httpOnly": false,
     "name": "wd",
